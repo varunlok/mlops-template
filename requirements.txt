@@ -1,6 +1,17 @@
-mlflow
+# --- Core ML and data ---
+scikit-learn
+pandas
+numpy
+
+# --- MLOps core components ---
+mlflow==2.14.0
 fastapi
 uvicorn
-evidently
+gunicorn
 pydantic
 xgboost<2.0
+
+# --- Monitoring and utilities ---
+evidently
+requests
+python-dotenv
