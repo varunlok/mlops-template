@@ -1,0 +1,6 @@
+mlflow
+fastapi
+uvicorn
+evidently
+pydantic
+xgboost<2.0
